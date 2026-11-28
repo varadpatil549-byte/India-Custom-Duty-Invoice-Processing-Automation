@@ -28,7 +28,7 @@ The application provides a centralized workspace to:
 - Monitor the last processing run
 - Track application readiness and processing status
 
-![Application Snapshot](assets/application-snapshot.png)
+![Application Snapshot](107c4a21-fdcb-4cc3-a578-422c10f83189.png)
 
 ---
 

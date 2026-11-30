@@ -1,0 +1,96 @@
+CUSTOM DUTY INVOICE PROCESSING AUTOMATION  
+RESTRICTED SOURCE LICENSE
+
+Copyright (c) 2026 Varad Patil  
+All Rights Reserved.
+
+1. LICENSE GRANT
+
+Permission is granted to view, read, study, and evaluate the source code contained in this repository for personal, educational, research, and evaluation purposes only.
+
+No other rights are granted unless expressly provided in writing by the copyright holder.
+
+2. RESTRICTIONS
+
+Without prior written permission from the copyright holder, you may NOT:
+
+- Copy, reproduce, or republish the source code or substantial portions of it.
+- Modify, adapt, translate, or create derivative works based on the source code.
+- Redistribute, sublicense, sell, rent, lease, or otherwise transfer the source code.
+- Use the source code or any derivative work for commercial purposes.
+- Incorporate the source code into another software product, application, service, or commercial solution.
+- Use the source code as the basis for a competing product or service.
+- Repackage or publish the source code, in whole or in part, on another repository, platform, marketplace, or distribution channel.
+- Remove, alter, or obscure copyright, attribution, licensing, or ownership notices.
+- Claim ownership of the original source code or represent the project as your own work.
+
+3. PUBLIC REPOSITORY NOTICE
+
+This repository is publicly available for viewing and evaluation. Public visibility of the repository does not grant permission to use, reproduce, modify, distribute, commercialize, or create derivative works from the source code.
+
+Viewing the source code is permitted. Reuse of the source code is not permitted unless expressly authorized under this license.
+
+4. COMMERCIAL USE
+
+Commercial use of this project or any substantial portion of its source code is strictly prohibited without prior written authorization from the copyright holder.
+
+Commercial use includes, but is not limited to:
+
+- Using the software within a commercial product or service.
+- Using the source code to provide services to customers or clients.
+- Selling or licensing the software or derivative works.
+- Incorporating the source code into internal commercial systems.
+- Using the project as part of a paid automation, consulting, implementation, or managed-service offering.
+
+5. DERIVATIVE WORKS
+
+Any modification, adaptation, extension, translation, or other derivative work based on this project requires prior written permission from the copyright holder.
+
+Permission to create a derivative work, if granted, does not automatically grant permission to distribute or commercialize that derivative work.
+
+6. THIRD-PARTY COMPONENTS
+
+This license applies only to the original work contained in this repository.
+
+Third-party libraries, frameworks, models, tools, or other components remain subject to their respective licenses and terms.
+
+Nothing in this license grants rights to third-party software, trademarks, copyrighted materials, or intellectual property.
+
+7. DATA AND CONFIDENTIAL INFORMATION
+
+This repository must not be used to store, reproduce, process, or distribute confidential, proprietary, personal, financial, customer, vendor, or production data belonging to any third party.
+
+Any sample data included in this repository is provided for demonstration or development purposes only.
+
+8. TRADEMARKS
+
+This license does not grant permission to use any trademarks, logos, brand names, company names, or other protected branding associated with the project or its author.
+
+9. NO WARRANTY
+
+THE SOFTWARE AND SOURCE CODE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+THE COPYRIGHT HOLDER DISCLAIMS ALL WARRANTIES, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+10. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR OTHER DAMAGES ARISING FROM OR RELATED TO THE USE OR INABILITY TO USE THIS SOFTWARE.
+
+11. TERMINATION
+
+Any rights granted under this license automatically terminate if you violate any of its terms.
+
+Upon termination, you must cease all use, reproduction, modification, distribution, and other activities involving the source code that are not otherwise permitted by applicable law.
+
+12. PERMISSION REQUESTS
+
+Requests for commercial use, redistribution, modification, derivative works, or other permissions not granted by this license must be made directly to the copyright holder.
+
+Written permission may be granted on a case-by-case basis.
+
+13. COPYRIGHT
+
+All rights not expressly granted under this license are reserved by the copyright holder.
+
+Copyright (c) 2026 Varad Patil  
+All Rights Reserved.
